@@ -1,0 +1,14 @@
+var numbers = [1, 2, 3, 4, 5];
+console.log(numbers);
+numbers.push(6);
+console.log(numbers);
+console.log(numbers.length);
+var popedEle = numbers.pop();
+console.log(popedEle);
+console.log(numbers.length);
+var names = ["sabita", "kunu", "ssd"];
+console.log(names);
+var empIds = [101, 102, "103"];
+console.log(empIds);
+var empList = [[101, "shailesh"], [102, "dnyani"]];
+console.log("details of emp1 is " + empList[1]);
